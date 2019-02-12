@@ -1,10 +1,19 @@
-Материалы, размещенные в данном репозитории являются вольным переводом курса [**Documenting APIs: A guide for technical writers**](https://idratherbewriting.com/learnapidoc/)  составленного Томом Джонсоном, техническим писателем Amazon.
+Конечная точка, Endpoint (эндпоинт) - шаблон URL, используемый для связи с API.
 
-Перевод курса пополняю по мере возможностей.
+Пример конечной точки:
 
-**Pull requests приветствуются переводчиком курса**
+    /this-is-an-endpoint
+    /another/endpoint
+    /some/other/endpoint
+    /login
+    /accounts
+    /cart/items
 
-Цель перевода курса:
+URL с конечной точкой выглядит следующим образом:
 
-- пройти курс, научиться документировать API, повысить свои soft skills техписателя;
-- освежить знания английского языка;
+    https://example.com/this-is-an-endpoint
+    https://example.com/another/endpoint
+    https://example.com/some/other/endpoint
+    https://example.com/login
+    https://example.com/accounts
+    https://example.com/cart/items
